@@ -1,6 +1,6 @@
 1000 Bullet games each match
 
-[Stockfish-BrainLearn +40](https://github.com/amchess/BrainLearn/blob/master/Tests/last/Stockfish-BrainLearn.pgn)
+[BrainLearn-Stockfish +40](https://github.com/amchess/BrainLearn/blob/master/Tests/last/Stockfish-BrainLearn.pgn)
 
 ![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearn-Stockfish.PNG)
 
@@ -8,7 +8,7 @@ BrainLearn-BrainLearnImproved with the private application on all a high level g
 
 ![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/6-5.jpg)
 
-[BrainLearn-BrainLearnImproved (with the newest private application only on win/loss in previous match: an improvement on very few games!) +5](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearn-BrainLearnImproved.pgn)
+[BrainLearnImproved-BrainLearn (with the newest private application only on win/loss in previous match: an improvement on very few games!) +5](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearn-BrainLearnImproved.pgn)
 
 ![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearn-BrainLearnImproved.PNG)
 
