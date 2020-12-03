@@ -1,4 +1,8 @@
-1000 Bullet games each match
+1000 Bullet games each match +50
+
+[BrainLearnPro-Eman6.60](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearnPro-Eman6.60.pgn)
+
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearnPro-Eman6.60.PNG)
 
 [BrainLearn-Stockfish +40](https://github.com/amchess/BrainLearn/blob/master/Tests/last/Stockfish-BrainLearn.pgn)
 
