@@ -1,3 +1,9 @@
+200 Blitz games Stockfish with one of the best ctg and BrainLearnPro only with its improved experience bin file
+
+[StockfishAndBookVSBrainLearnPro](https://github.com/amchess/BrainLearn/blob/master/Tests/last/StockfishAndBookVSBrainLearnPro.pgn.pgn)
+
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/last/StockfishAndBookVSBrainLearnPro.PNG)
+
 1000 Bullet games each match +50
 
 [BrainLearnPro-Eman6.60](https://github.com/amchess/BrainLearn/blob/master/Tests/last/BrainLearnPro-Eman6.60.pgn)
