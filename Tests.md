@@ -1,6 +1,9 @@
-200 Blitz games Stockfish with one of the best ctg and BrainLearnPro only with its improved experience bin file
+1000 bullet games Stockfish vs Brainearn + readonly QL experience
 
-[StockfishAndBookVSBrainLearnPro](https://github.com/amchess/BrainLearn/blob/master/Tests/last/StockfishAndBookVSBrainLearnPro.pgn.pgn)
+[StockfishVSBrainLearnROQL] (https://github.com/amchess/BrainLearn/blob/master/Tests/BulletQLReadOnlyNNUE040822.pgn)
+
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/BulletQLReadOnlyNNUE040822.PNG)
+
 
 ![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/last/StockfishAndBookVSBrainLearnPro.PNG)
 
