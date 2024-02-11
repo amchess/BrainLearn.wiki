@@ -1,3 +1,10 @@
+30s+10s:
+King's Indian Saemisch: 
+1. d4 {book} Nf6 {book} 2. c4 {book} g6 {book} 3. Nc3 {book} Bg7 {book} 4. e4 {book} d6 {book} 5. f3 {book} O-O {book} 6. Be3 {book} e5 {book}
+7. d5 {book} c6 {book}
+[Test new learning vs old 1000 bullet games](https://github.com/amchess/BrainLearn/blob/master/Tests/KI01172024oldnew.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/KI01172024oldnew.png)
+
 160 LTC (25+10) games Stockfish vs Brainearn in 4 steps of 40 games (two in self and two in Q/Self learning) on the following sharp 
 Mar Del Plata King's indian variation: **1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7 9.b4 Ne8  10.c5 f5 11.Nd2 Nf6 12.f3 f4
 
