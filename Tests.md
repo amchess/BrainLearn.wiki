@@ -7,31 +7,31 @@ King's Indian Saemisch:
 160 LTC (25+10) games Stockfish vs Brainearn in 4 steps of 40 games (two in self and two in Q/Self learning) on the following sharp 
 Mar Del Plata King's indian variation: **1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7 9.b4 Ne8  10.c5 f5 11.Nd2 Nf6 12.f3 f4
 
-[MarDelPlata Standard R-learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata1.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata1.PNG)
+[MarDelPlata Standard R-learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata1.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata1.PNG)
 
-[MarDelPlata Standard R-learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata2.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata2.PNG)
+[MarDelPlata Standard R-learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata2.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata2.PNG)
 
-[MarDelPlata Self/Q learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata3.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata3.PNG)
+[MarDelPlata Self/Q learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata3.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata3.PNG)
 
-[MarDelPlata Self/Q learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata4.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/MarDelPlata4.PNG)
+[MarDelPlata Self/Q learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata4.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/MarDelPlata4.PNG)
 
-800 blitz games (4+2) games Stockfish vs Brainearn in 4 steps of 40 games (two in self and two in Q/Self learning) on the [100 positional traits](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test-100-2023.pgn) test suite
+800 blitz games (4+2) games Stockfish vs Brainearn in 4 steps of 40 games (two in self and two in Q/Self learning) on the [100 positional traits](https://github.com/amchess/ShashChess/blob/master/TestsuiteCenterType/Test-100-2023.pgn) test suite
 
-[200 Standard R-learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite1.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite1.PNG)
+[200 Standard R-learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite1.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite1.PNG)
 
-[200 Standard R-learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite2.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite2.PNG)
+[200 Standard R-learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite2.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite2.PNG)
 
-[200 Self/Q learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite3.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite3.PNG)
+[200 Self/Q learning 1](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite3.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite3.PNG)
 
-[200 Self/Q learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite4.pgn)
-![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/Tests/200Suite4.PNG)
+[200 Self/Q learning 2](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite4.pgn)
+![Summary](https://github.com/amchess/BrainLearn/blob/master/Tests/200Suite4.PNG)
 
 # 
 ## 
